@@ -1,0 +1,152 @@
+/* sm screen */
+@media (min-width: 576px){
+html{
+    font-size: 16px;
+}
+
+
+.cantainer-header-sm{
+padding: 120px 12px 30px 12px; 
+}
+
+
+}
+/* md screen */
+@media (min-width: 768px){
+
+    html{
+    font-size: 18px;
+}
+
+.first1{
+    padding: 24px;
+    background-color: var(--bg-first);
+    border-radius: 10px;
+    border: 1px solid #bababa27;
+}
+
+
+
+
+
+.card {
+   flex: 0 0 50%;
+  }
+
+
+
+
+
+.cantainer-header-sm{
+padding: 120px 12px 30px 12px; 
+}
+
+.button-setting.active{
+    right: 266px;
+}
+
+
+}
+/* lg screen */
+@media (min-width: 992px){
+
+
+.background2-image{
+     position: absolute;
+     transform: translateX(60%);
+     z-index: 3;
+}
+.hero-image-wrapper img{
+    position: absolute;
+     transform: translateX(65%);
+}
+
+
+ .card {
+    flex: 0 0 33.333%;
+  }
+
+
+
+.hero-image-wrapper {
+    width: 400px;
+}
+ html{
+    font-size: 20px;
+}   
+    
+.cricleLine{
+    top: 50%;
+    right: 98%;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    transform: translatey(-50%);
+    border: 4px solid #000;
+}
+
+.anchor-style{
+    width: 50%;
+}
+
+
+.button-setting.active{
+    right: 283px;
+}
+
+
+
+
+}
+/* xlg screen */
+@media (min-width: 1200px){
+    .pad-200{
+    padding-top: 100px;
+}
+html{
+    font-size: 20px;
+}
+
+
+.cantainer-header-lg{
+    padding: 0 32px;
+    margin: auto;
+}
+
+
+.button-setting.active{
+    right: 284px;
+}
+
+
+
+}
+/* xxlg */
+@media (min-width: 1400px){
+    .pad-200{
+    padding-top: 100px;
+}
+html{
+    font-size: 20px;
+}
+.f700-72{
+    font-size: 72px;
+    font-weight: 900;
+}
+.f600-16{
+    font-size: 16px;
+    font-weight: 600;
+}
+.f400-20{
+    font-size: 20px;
+    font-weight: 400;
+}
+.f700-18{
+    font-size: 18px;
+    font-weight: 700;
+}
+.f600-14{
+    font-size: 14px;
+    font-weight: 600;
+}
+}
